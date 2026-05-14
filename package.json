@@ -1,0 +1,14 @@
+{
+  "name": "shopnest",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm run dev",
+    "dev:backend": "cd backend && node index.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
